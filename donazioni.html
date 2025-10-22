@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Donazioni - Volontari Uniti</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="assets/css/style.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+</head>
+
+
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="index.html">
+                    <img src="assets/images/logo.jpg" alt="Logo Volontari Uniti" class="nav-logo">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="poverta.html">La Povertà</a></li>
+                        <li class="nav-item"><a class="nav-link" href="progetti.html">I Nostri Progetti</a></li>
+                        <li class="nav-item"><a class="nav-link" href="donazioni.html">Donazioni</a></li>
+                    </ul>
+                </div>
+            </div>
+        
+        </nav>
+    </header>
+
+    <main class="container mt-4">
+        <h1 class="text-center">
+            <i class="bi bi-heart-fill me-2" style="color:#d63384;"></i>
+            Fai una donazione
+        </h1>
+        <div id="alertPlaceholder"></div>
+        <div id="alertPlaceholder1"></div>
+        <div class="form-container">
+            <form id="donationForm" novalidate>
+                <div class="mb-3">
+                        <label for="name" class="form-label">
+                            <i class="bi bi-person-fill me-2" style="color:#0d6efd;"></i>
+                            Nome e Cognome:
+                        </label>
+                    <input type="text" id="name" class="form-control" required>
+                </div>
+                <div class="mb-3">
+                        <label for="gender" class="form-label">
+                            <i class="bi bi-people-fill me-2" style="color:#6f42c1;"></i>
+                            Genere:
+                        </label>
+                    <select class="form-select" id="gender" aria-label="Disabled select example">
+                        <option selected>Inserisci il genere</option>
+                        <option value="1">Uomo</option>
+                        <option value="2">Donna</option>
+                    </select>
+                </div>
+                <div class="mb-3">
+                        <label for="email" class="form-label">
+                            <i class="bi bi-envelope-fill me-2" style="color:#fd7e14;"></i>
+                            Email:
+                        </label>
+                    <input type="text" id="email" class="form-control">
+                </div>
+                <div class="mb-3">
+                        <label for="amount" class="form-label" id="soldi">
+                            <i class="bi bi-cash-coin me-2" style="color:#198754;"></i>
+                            Importo (€):
+                        </label>
+                    <input type="number" id="amount" class="form-control" min="1" required>
+                </div>
+                <div class="mb-3">
+                        <label for="iban" class="form-label">
+                            <i class="bi bi-credit-card-2-front-fill me-2" style="color:#6610f2;"></i>
+                            Il tuo IBAN:
+                        </label>
+                    <input type="text" id="iban" class="form-control">
+                    <div class="form-text">Inserisci il tuo IBAN per ricevere eventuali rimborsi</div>
+                </div>
+                <div class="mb-3">
+                        <label for="message" class="form-label">
+                            <i class="bi bi-chat-left-dots-fill me-2" style="color:#0dcaf0;"></i>
+                            Messaggio:
+                        </label>
+                    <textarea id="message" class="form-control" rows="4"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary"><i class="bi bi-heart-fill me-2"></i>Dona Ora</button>
+            </form>
+        </div>
+    </main>
+
+    <script src="assets/js/script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
